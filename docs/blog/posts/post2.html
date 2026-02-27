@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>AxelBase – Ultra Counter</title>
+    <link rel="icon" href="../../AxelLab-Logo.ico" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Precision text analysis engine - Up to 1 Billion Characters" />
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+
+    <link href="../../_app/immutable/entry/start.CmKYvUlI.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/CxP8Jy8D.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/C7ahU6Rt.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/BuWsF9Ju.js" rel="modulepreload">
+		<link href="../../_app/immutable/entry/app.BN5bn8Md.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/BdQ_fxsV.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/DzJsE_xM.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/CVvkFxNF.js" rel="modulepreload">
+		<link href="../../_app/immutable/nodes/0.C7mxQyrh.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/4mLfT0Ki.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/CvbWaIz8.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/BusB4SST.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/BVEhXgIt.js" rel="modulepreload">
+		<link href="../../_app/immutable/nodes/5.CalkBfDo.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/BXA7UjdM.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/tr_BXdHR.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/MTGYHBF4.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/DboI9V4v.js" rel="modulepreload">
+		<!--1apmzc4--><meta name="description" content="Technical breakdown of client-side Markdown validation using native JavaScript APIs."/><!----><title>How Browser-Based Link Validation Works | AxelBase Blog</title>
+		<link href="../../_app/immutable/assets/0.d06S-NbW.css" rel="stylesheet">
+		<link href="../../_app/immutable/assets/5.VsPoHc_4.css" rel="stylesheet">
+  </head>
+  <body data-bs-theme="light">
+    <div style="display: contents"><!--[--><!--[--><!--[--><header class="fixed-top p-3 w-100" style="z-index: 1040;"><nav class="container glass-card rounded-pill px-4 py-2 d-flex justify-content-between align-items-center" style="max-width: 1200px;"><div class="d-flex align-items-center gap-3"><a href="../../" class="d-flex align-items-center gap-2 logo-group text-decoration-none svelte-12qhfyh"><img src="../../AxelLab-Logo.ico" alt="Logo" style="height: 32px; transition: transform 0.3s;" class="logo-img svelte-12qhfyh"/> <span class="fw-bold fs-5 tracking-tight" style="color: var(--color-text-main);">AxelBase</span></a> <button class="btn p-0 border-0 ms-2 theme-btn svelte-12qhfyh" aria-label="Toggle Theme"><i class="bi bi-moon-stars-fill text-primary fs-5"></i></button></div> <div class="d-flex align-items-center gap-2"><ul class="nav d-none d-lg-flex align-items-center gap-2 m-0"><li><a class="nav-link-custom svelte-12qhfyh" href="../../">Home</a></li> <li><a class="nav-link-custom svelte-12qhfyh" href="../../#about">About</a></li> <li><a class="nav-link-custom svelte-12qhfyh" href="../../#how-to-use">How It Works</a></li> <li><a class="nav-link-custom svelte-12qhfyh" href="../../#faq">FAQ</a></li> <li><a class="nav-link-custom svelte-12qhfyh" href="../../blog">Blog</a></li></ul> <div class="position-relative ms-lg-3"><button class="bmac-button d-flex align-items-center gap-2 text-white border-0 px-4 py-2 rounded-pill shadow-sm svelte-12qhfyh" aria-label="Support options"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M2,21V19H20V21H2M20,8V5H4V8H20M20,10H4V13C4,14.38 4.5,15.63 5.31,16.58L11.64,19H12.36L18.69,16.58C19.5,15.63 20,14.38 20,13V10M16,2H8V4H16V2Z"></path></svg> <span class="d-none d-sm-inline fw-semibold">Buy me a Coffee</span> <span class="d-sm-none fw-semibold">Coffee</span></button> <!--[!--><!--]--></div></div></nav></header> <main style="padding-top: 100px;"><!--[--><!--[--><div class="progress-container svelte-1apmzc4"><div class="progress-bar svelte-1apmzc4" style="width: 0%"></div></div> <div class="container py-5 post-layout svelte-1apmzc4"><nav class="breadcrumbs mb-4"><a href="../../blog" class="breadcrumb-item text-decoration-none"><i class="bi bi-chevron-left"></i> Back to Blog</a></nav> <article class="glass-card p-4 p-md-5"><header class="mb-5"><span class="post-tag mb-2 d-inline-block svelte-1apmzc4">Technical Deep Dive</span> <h1 class="display-4 fw-bold text-gradient mb-3">How Browser-Based Link Validation Actually Works</h1> <div class="d-flex align-items-center gap-3 text-muted small"><span class="d-flex align-items-center gap-1"><i class="bi bi-calendar3"></i> Feb 21, 2026</span> <span class="d-flex align-items-center gap-1"><i class="bi bi-code-slash"></i> Web APIs</span></div></header> <section class="prose svelte-1apmzc4"><p class="lead fw-medium">AxelBase operates completely within your browser, leveraging native web APIs to parse content and test links without any server involvement.</p> <h2 class="h3 fw-bold mt-5 mb-3 text-primary">1. Local Parsing &amp; Extraction</h2> <p>First, the tool reads your input as plain text. It uses a lightweight parser to scan for patterns defined in the <code class="svelte-1apmzc4">CommonMark</code> specification. This includes:</p> <ul class="custom-list svelte-1apmzc4"><li class="svelte-1apmzc4">Standard <strong>inline links</strong> <code class="svelte-1apmzc4">[text](url)</code></li> <li class="svelte-1apmzc4"><strong>Reference-style</strong> definitions <code class="svelte-1apmzc4">[id]: url</code></li> <li class="svelte-1apmzc4"><strong>Autolinks</strong> wrapped in <code class="svelte-1apmzc4">&lt;brackets></code></li> <li class="svelte-1apmzc4"><strong>Image sources</strong> inside <code class="svelte-1apmzc4">![]()</code> tags</li></ul> <h2 class="h3 fw-bold mt-5 mb-3 text-primary">2. The Validation Engine</h2> <p>Once URLs are extracted, the checker sends HTTP requests directly from your browser using the native <code class="api-code svelte-1apmzc4">fetch()</code> API. To optimize speed and save your bandwidth, the engine follows a specific hierarchy:</p> <div class="feature-callout my-4 p-4 rounded-4 svelte-1apmzc4"><ol class="mb-0"><li class="mb-2"><strong>HEAD Request:</strong> We first ask the server for <em>headers only</em>. This is ultra-fast as it doesn't download the whole page.</li> <li><strong>GET Fallback:</strong> If a server blocks HEAD requests, we gracefully switch to a GET request, often with a <code class="svelte-1apmzc4">Range</code> header to stop after the first few bytes.</li></ol></div> <p>During this phase, redirects are followed automatically up to a configurable limit, and <strong>timeouts</strong> are enforced to ensure one slow website doesn't hang your entire scan.</p> <h2 class="h3 fw-bold mt-5 mb-3 text-primary">3. Handling Edge Cases &amp; Privacy</h2> <p>Relative paths and internal anchors (<code class="svelte-1apmzc4">#heading-name</code>) are handled by simulating a virtual project structure. You can define a "Base Path" so the tool knows how to resolve links like <code class="svelte-1apmzc4">./docs/setup.md</code> just like GitHub or your production site would.</p> <div class="security-card mt-5 p-4 rounded-4 border border-info d-flex align-items-start gap-3 svelte-1apmzc4"><i class="bi bi-shield-lock-fill fs-2 text-info"></i> <div><h5 class="fw-bold text-info">Privacy by Design</h5> <p class="small mb-0 text-muted">No request is ever sent to an AxelBase server. No analytics endpoints are pinged. Your documentation remains strictly between your browser and the target links you are checking.</p></div></div> <p class="italic-note py-4 mt-5 border-top border-bottom text-center svelte-1apmzc4">Next we will cover practical steps to get your first validation results quickly and accurately.</p></section> <footer class="mt-5 pt-4 d-flex justify-content-between align-items-center"><div class="share-links d-flex gap-2"><button class="btn btn-sm glass-card border-1 px-3" title="Share on X"><i class="bi bi-twitter-x"></i></button> <button class="btn btn-sm glass-card border-1 px-3" title="Copy Link"><i class="bi bi-link-45deg"></i></button></div> <a href="../../blog/posts/post3" class="btn btn-primary px-4">Next: Getting Started →</a></footer></article></div><!--]--><!--]--></main> <footer class="py-5 border-top mt-5"><div class="container d-flex flex-column flex-md-row justify-content-between align-items-center text-muted small"><p class="m-0">© 2026 AxelBase • Web Worker Character Analytics</p> <div class="d-flex gap-4 mt-3 mt-md-0"><a href="../../privacy" class="text-decoration-none nav-link-custom p-0 svelte-12qhfyh">Privacy</a> <a href="../../terms" class="text-decoration-none nav-link-custom p-0 svelte-12qhfyh">Terms</a></div></div></footer><!--]--><!--]--> <!--[!--><!--]--><!--]-->
+			
+			<script>
+				{
+					__sveltekit_mlw3aw = {
+						base: new URL("../..", location).pathname.slice(0, -1),
+						assets: "/word-counter"
+					};
+
+					const element = document.currentScript.parentElement;
+
+					Promise.all([
+						import("../../_app/immutable/entry/start.CmKYvUlI.js"),
+						import("../../_app/immutable/entry/app.BN5bn8Md.js")
+					]).then(([kit, app]) => {
+						kit.start(app, element, {
+							node_ids: [0, 5],
+							data: [null,null],
+							form: null,
+							error: null
+						});
+					});
+				}
+			</script>
+		</div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
